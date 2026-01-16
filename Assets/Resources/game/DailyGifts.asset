@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efe18b9ba3382736479da24017ceb4d8, type: 3}
+  m_Name: DailyGifts
+  m_EditorClassIdentifier:
+  cycleMultiplier: 2
+  rewardConfig:
+  - type: 0
+    reward: 100
+    backSimple: {fileID: 21300000, guid: af05911160cc2b94db47c288e68e36c5, type: 2}
+    backToday: {fileID: 21300000, guid: 7307e2dabf566124bbd14a656fc60f87, type: 2}
+    coinsClaimed: {fileID: 21300000, guid: 1be375848ae4e024bb242f05670eea90, type: 2}
+    coinsToday: {fileID: 21300000, guid: 5d0726ae37c3528419572b7d5134373e, type: 2}
+    coinsFuture: {fileID: 21300000, guid: 355b31c4a443d2a4a92727b048f841f5, type: 2}
+    bigCoins: {fileID: 21300000, guid: ca471fa7eae5c36459d3785ac2c64181, type: 2}
+  - type: 1
+    reward: 300
+    backSimple: {fileID: 21300000, guid: af05911160cc2b94db47c288e68e36c5, type: 2}
+    backToday: {fileID: 21300000, guid: 7307e2dabf566124bbd14a656fc60f87, type: 2}
+    coinsClaimed: {fileID: 21300000, guid: 061f00a6639c77443ac3b1e142880d3d, type: 2}
+    coinsToday: {fileID: 21300000, guid: a58d9d5f838a2544383d1b52eba62911, type: 2}
+    coinsFuture: {fileID: 21300000, guid: 7b9b9f40c1496bf4288cf6e3053b4cfe, type: 2}
+    bigCoins: {fileID: 21300000, guid: 9d6f9a15946e1e04ebc806a317c4e787, type: 2}
+  - type: 2
+    reward: 500
+    backSimple: {fileID: 21300000, guid: af05911160cc2b94db47c288e68e36c5, type: 2}
+    backToday: {fileID: 21300000, guid: 7307e2dabf566124bbd14a656fc60f87, type: 2}
+    coinsClaimed: {fileID: 21300000, guid: c4e84be3fd135894baf3a175a0d35ef1, type: 2}
+    coinsToday: {fileID: 21300000, guid: 50381a88be137d040bd15bc83f4c55d3, type: 2}
+    coinsFuture: {fileID: 21300000, guid: 53e9cadfc9638db44a9c2bf088881736, type: 2}
+    bigCoins: {fileID: 21300000, guid: 73a08c0a542b3b84f8da4c5388095b82, type: 2}
+  rewards: 00000000000000000100000001000000010000000100000002000000020000000200000002000000020000000200000002000000020000000200000001000000

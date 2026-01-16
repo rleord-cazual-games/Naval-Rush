@@ -1,0 +1,26 @@
+public enum ShopItemType
+{
+	None = 0,
+	CoinsExtraSmall = 1,
+	CoinsExtraSmallSale = 2,
+	CoinsSmall = 3,
+	CoinsSmallSale = 4,
+	CoinsMedium = 5,
+	CoinsMediumSale = 6,
+	CoinsLarge = 7,
+	CoinsLargeSale = 8,
+	GemsExtraSmall = 11,
+	GemsExtraSmallSale = 12,
+	GemsSmall = 13,
+	GemsSmallSale = 14,
+	GemsMedium = 15,
+	GemsMediumSale = 16,
+	GemsLarge = 17,
+	GemsLargeSale = 18,
+	DoubleCoins = 21,
+	DoubleCoinsSale = 22,
+	NoAds = 23,
+	SubscriptionWeekly = 31,
+	SubscriptionMonthly = 32,
+	SubscriptionYearly = 33
+}

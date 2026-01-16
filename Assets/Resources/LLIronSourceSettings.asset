@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66d2949798a8bb0b9553a6e0cc7f73eb, type: 3}
+  m_Name: LLIronSourceSettings
+  m_EditorClassIdentifier:
+  appKey: 7eafe4d5
+  checkValidate: 0
+  excludeFrameworks: []
+  linkIronSourceFramework: 1
+  modules: 7
+  isNeedUseSafeArea: 1
+  bannerSettings:
+    sizeType: 0
+    position: 0
+    customBannerSize: {x: 100, y: 100}
+  androidSettings:
+    androidManifestElements:
+    - parent: 1
+      contentFormat: "<activity\n            android:name=\"com.google.android.gms.ads.AdActivity\"\n            android:configChanges=\"keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize\"\n            android:theme=\"@android:style/Theme.Translucent\" />"
+    isUseStartGradleElements: 1
+    androidGradleElements:
+    - type: 0
+      additionalText: compile 'com.ironsource.sdk:mediationsdk:6.7.12@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:applovinadapter:4.3.0@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:admobadapter:4.3.0@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:chartboostadapter:4.1.6@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:facebookadapter:4.3.0@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:tapjoyadapter:4.1.3@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:unityadsadapter:4.1.2@jar'
+    - type: 0
+      additionalText: compile 'com.ironsource.adapters:vungleadapter:4.1.4@jar'
+    - type: 0
+      additionalText: compile 'com.google.code.gson:gson:2.8.2'
+    - type: 0
+      additionalText: "compile 'javax.inject:javax.inject:1'\ncompile 'de.greenrobot:eventbus:2.2.1'\ncompile 'io.reactivex:rxjava:1.2.0'\ncompile 'io.reactivex:rxandroid:1.2.1'\ncompile 'com.squareup.okhttp3:okhttp:3.6.0'\ncompile 'com.squareup.okio:okio:1.11.0'\ncompile 'com.squareup.retrofit2:retrofit:2.2.0'\ncompile 'com.squareup.retrofit2:converter-gson:2.2.0'\ncompile 'com.squareup.retrofit2:adapter-rxjava:2.2.0'\ncompile 'com.google.dagger:dagger:2.7'\ncompile 'com.github.vungle:vungle-android-sdk:6.3.17'\ncompile 'com.android.support:recyclerview-v7:25.3.1'\n"
+    - type: 1
+      additionalText: maven { url "https://dl.bintray.com/ironsource-mobile/android-sdk" }
+    - type: 1
+      additionalText: maven { url "https://dl.bintray.com/ironsource-mobile/android-adapters" }
+    - type: 1
+      additionalText: maven { url "https://jitpack.io" }
+    - type: 0
+      additionalText: compile "com.google.android.gms:play-services-ads:$GOOGLE_PLAY_SERVICES"

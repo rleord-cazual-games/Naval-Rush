@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1195011461182026
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4411169374675365}
+  - component: {fileID: 114972986788261011}
+  m_Layer: 8
+  m_Name: Shotgun
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4411169374675365
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1195011461182026}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114972986788261011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1195011461182026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eccec9f8d9cd175b7a31f7b034ded22, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  prefabShell: {fileID: 114319493006473720, guid: 345cd2444b56fda4ca65e5fff423c29c, type: 2}
+  timeReload: 0.1
+  sizeMagazine: 7
+  rateOfFire: 0.001
+  spray: 0.25
+  shootEffect: {fileID: 114830206383589051, guid: cf259c20d6915724da031308555ecbca, type: 2}
+  magazineVibrationType: 104
+  shellVibrationType: 104
+  shotClip: {fileID: 0}
+  magazineClip: {fileID: 8300000, guid: 78e4be09ea2f8854b895944720c6fe7d, type: 3}
+  reloadClip: {fileID: 8300000, guid: 92cf500c6dec6384bb49d8aa8922e7f1, type: 3}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1195011461182026}
+  m_IsPrefabParent: 1

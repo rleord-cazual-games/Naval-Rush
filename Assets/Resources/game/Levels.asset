@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2ca44a4782628a04a7ec457ad396876, type: 3}
+  m_Name: Levels
+  m_EditorClassIdentifier:
+  configs:
+  - PrefabBack: {fileID: 1828719340408088, guid: d00b3b84097dbc04fbc2cc75495aeadb, type: 2}
+    PrefabPinata: {fileID: 114246805148444136, guid: 353efd6d550a8c3438bc8e89e6b792b8, type: 2}
+  - PrefabBack: {fileID: 1452833028911768, guid: 67b21bd13e4f84943bbb3369ce994e22, type: 2}
+    PrefabPinata: {fileID: 114113511298036601, guid: 0b157ca162a85464dbed4dcb8cc90295, type: 2}
+  - PrefabBack: {fileID: 1313731000344976, guid: 1195342414acc1640a0c86bfcda4041a, type: 2}
+    PrefabPinata: {fileID: 114246805148444136, guid: 353efd6d550a8c3438bc8e89e6b792b8, type: 2}
+  - PrefabBack: {fileID: 1384992650156800, guid: 984a368a2bb2c1247967c6866b14e89b, type: 2}
+    PrefabPinata: {fileID: 114130392815679699, guid: 4331f7fec38eed046a53bd1d7a0f065d, type: 2}
+  - PrefabBack: {fileID: 1301935575009599, guid: 6ac035aad8917ce48b0b403fdd1c8c9d, type: 2}
+    PrefabPinata: {fileID: 114764468389880144, guid: 9098d65ef64c3264d89dc7e0a2030d1b, type: 2}
+  coinsBase: 20
+  coinsUpgrate: 30
+  finishSpawn: 1.15
+  HealthFirstLevel: 200
+  HealthSecondLevel: 310
+  HealthUpgradePowLevel: 1.24

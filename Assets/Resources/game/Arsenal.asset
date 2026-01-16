@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fa6a1363afd700d4fceca1c56b1cdbf, type: 3}
+  m_Name: Arsenal
+  m_EditorClassIdentifier:
+  weapons:
+  - Type: 4
+    Sprite: {fileID: 21300000, guid: 824b2e43e33243149b75e775ef163115, type: 2}
+    Prefab: {fileID: 114601053374818982, guid: 79e277b9925ae9948a0b8687e9136a55, type: 2}
+    Price: 0
+    AmmoBase: 14
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 52
+    DamageBase: 14
+    DamageUpgrade: 1
+    DamageUpgradePrice: 51
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 1
+    Sprite: {fileID: 21300000, guid: d584d5af82cd8e949998ccf64ccc0d3d, type: 2}
+    Prefab: {fileID: 114531626650180954, guid: f5fd9f0e01f95ef4aa820fe6ff00bec0, type: 2}
+    Price: 1680
+    AmmoBase: 21
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 94
+    DamageBase: 19
+    DamageUpgrade: 1
+    DamageUpgradePrice: 106
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 2
+    Sprite: {fileID: 21300000, guid: 4ae08bd61b05e554aafc01e9f2e09b93, type: 2}
+    Prefab: {fileID: 114698139080389413, guid: ab9850fe21f5bcb4c93146ec6ce554ab, type: 2}
+    Price: 4704
+    AmmoBase: 25
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 191
+    DamageBase: 28
+    DamageUpgrade: 1
+    DamageUpgradePrice: 170
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 3
+    Sprite: {fileID: 21300000, guid: 9225bdf6b241ce044a555c3192b0ad54, type: 2}
+    Prefab: {fileID: 114930183894461331, guid: 247d36d2307f40846a6663e06285b709, type: 2}
+    Price: 13171
+    AmmoBase: 26
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 313
+    DamageBase: 49
+    DamageUpgrade: 2
+    DamageUpgradePrice: 335
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 8
+    Sprite: {fileID: 21300000, guid: ba2bd7f74976e5a44b20b227b1251bf1, type: 2}
+    Prefab: {fileID: 114860490051230597, guid: 3ae6477e38b46b545970a8a3d828eea7, type: 2}
+    Price: 36879
+    AmmoBase: 34
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 579
+    DamageBase: 67
+    DamageUpgrade: 2
+    DamageUpgradePrice: 588
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 5
+    Sprite: {fileID: 21300000, guid: 577418d69cc934d48b13531bf60757b7, type: 2}
+    Prefab: {fileID: 114526374651078665, guid: 57e5d9b973fe51144886465f6c5641b1, type: 2}
+    Price: 103262
+    AmmoBase: 37
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 1049
+    DamageBase: 111
+    DamageUpgrade: 3
+    DamageUpgradePrice: 1052
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 6
+    Sprite: {fileID: 21300000, guid: 18410677dc184df469143719aa8b620c, type: 2}
+    Prefab: {fileID: 114050823104309793, guid: 9af88f51b3f9e824c941eec8729cb6fc, type: 2}
+    Price: 289134
+    AmmoBase: 37
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 1960
+    DamageBase: 199
+    DamageUpgrade: 5
+    DamageUpgradePrice: 1820
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 10
+    Sprite: {fileID: 21300000, guid: 1da5178546c6b0c49b06e3db8ae2b6d6, type: 2}
+    Prefab: {fileID: 114605825131716232, guid: 971c85e5f127fae48b2b0d6ee4c97a6c, type: 2}
+    Price: 809576
+    AmmoBase: 43
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 3444
+    DamageBase: 308
+    DamageUpgrade: 7
+    DamageUpgradePrice: 3360
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 9
+    Sprite: {fileID: 21300000, guid: 748cb672fb1db444baf8b691ec2383fe, type: 2}
+    Prefab: {fileID: 114972986788261011, guid: ac7080c066955c940ae62d7a287b7753, type: 2}
+    Price: 2266812
+    AmmoBase: 46
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 6200
+    DamageBase: 519
+    DamageUpgrade: 11
+    DamageUpgradePrice: 6044
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 0
+    Sprite: {fileID: 21300000, guid: 5a909d2ac3fd0c34c944f9b6865ad336, type: 2}
+    Prefab: {fileID: 114146740626879084, guid: 779daff86ed5b6341b2949a4aecc26d5, type: 2}
+    Price: 6347074
+    AmmoBase: 55
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 11101
+    DamageBase: 781
+    DamageUpgrade: 14
+    DamageUpgradePrice: 10940
+    CoinsBase: 1
+    CoinsUpgrate: 1
+  - Type: 7
+    Sprite: {fileID: 21300000, guid: 2c04a78f2725c72489ce2ba3f818a198, type: 2}
+    Prefab: {fileID: 114552904504146385, guid: c2930e3e4deb2a2498161030e8fe8491, type: 2}
+    Price: 17771806
+    AmmoBase: 65
+    AmmoUpgrade: 1
+    AmmoUpgradePrice: 20006
+    DamageBase: 1190
+    DamageUpgrade: 18
+    DamageUpgradePrice: 19667
+    CoinsBase: 1
+    CoinsUpgrate: 1

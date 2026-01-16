@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18010ff4f24bff00e3659136e2c39f68, type: 3}
+  m_Name: LLPrivacySettings
+  m_EditorClassIdentifier:
+  appID: com.playgendary.pinatamasters
+  developmentSecretKey: 7dc89e91-e4d5-4d8d-a902-2340c009630e
+  productionSecretKey: d1eceab2-62d7-4706-b506-c1bfef1c7e2f
+  termsOfUseUri: https://www.playgendary.com/terms_and_policy
+  secondsForSendDataOnServer: 10
+  publisherID: pub-2426838779592611
+  maxSecondsBeforeEeaLocationResponse: 2
+  additionalDelayBeforeFirstGDPRPopup: -1
+  androidSettings:
+    androidManifestElements: []
+    isUseStartGradleElements: 1
+    androidGradleElements:
+    - type: 0
+      additionalText: compile 'com.google.android.ads.consent:consent-library:1.0.4'
+    - type: 1
+      additionalText: maven { url 'https://maven.google.com' }
